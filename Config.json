@@ -1,0 +1,23 @@
+{
+    "Image": {
+        "Extensions": [
+            ".png",
+            ".jpg",
+            ".jpeg",
+            ".tiff",
+            ".webp"
+        ],
+        "MetadataTags": [
+            "GPSInfo"
+        ]
+    },
+    "Video": {
+        "Extensions": [
+            ".mp4"
+        ],
+        "MetadataTags": [
+            "location",
+            "location-eng"
+        ]
+    }
+}
